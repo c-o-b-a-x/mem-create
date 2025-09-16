@@ -246,7 +246,7 @@
           formMsg.classList.add("text-danger");
           formMsg.classList.remove("text-success");
         }
-
+    else{
         formMsg.textContent = "Meme added!";
         formMsg.classList.add("text-success");
         formMsg.classList.remove("text-danger");
@@ -254,8 +254,9 @@
         const newMeme = makeMemeCard(url, toptext, bottom);
         gallery.prepend(newMeme);
 
-        memeForm.reset();
+        memeForm.reset();}
       });
     </script>
   </body>
 </html>
+
